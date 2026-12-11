@@ -48,6 +48,18 @@ Quran text databases, translations, Mushaf layouts, and related datasets.
 - **Format:** JSON
 - **License:** Open source
 
+### 5. **islamic-data-json**
+- **URL:** https://ahmedelaaserai.github.io/islamic-data-json/
+- **GitHub:** https://github.com/AhmedElaaserAI/islamic-data-json
+- **Features:**
+  - 6 normalized Arabic Quran Tafsirs (full books & per-surah splits, 6,236 ayahs each)
+  - 56 verified Ayah-by-Ayah Quran audio reciters (Hafs & Warsh)
+  - 604 Madinah Mushaf PNG pages (`1200x1941`) + Surah/Ayah/Juz `pages-map.json`
+  - Complete Hisn al-Muslim Adhkar (`132` chapters, `267` items)
+  - Zero-key jsDelivr CDN + `manifest.json` & `llms.txt`
+- **Format:** UTF-8 JSON, PNG
+- **License:** MIT
+
 ---
 
 ## Mushaf Layouts
